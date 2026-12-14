@@ -1,0 +1,390 @@
+.clearfix:after{
+  content: "";
+  display: block;
+  clear: both;
+}
+.header{
+  padding: 20px 20px;
+  background: #fff;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  width: 100%;
+}
+.header-logo{
+  float: left;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.header-logo a{
+  display: flex;
+  align-items: center;
+  line-height: 0;
+}
+.header-logo-kgi img{
+  width: 160px;
+  height: auto;
+}
+.header-logo-nextbank img{
+  display: block;
+  width: auto;
+  height: 32px;
+  transform: translateY(2px);
+}
+.header-logo-dividingLine{
+  width: 1px;
+  height: 32px;
+  background: #ccc;
+}
+.header .navBar{
+  float: right;
+}
+.header .navBar ul{
+  list-style: none;
+  font-size: 0px;
+  text-align: right;
+  padding: 0px;
+  margin: 0px;
+}
+.header .navBar ul li{
+  display: inline-block;
+  vertical-align: middle;
+  padding: 0px 18px;
+  position: relative;
+}
+.header .navBar ul li:before{
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 8px;
+  width: 1px;
+  height: 20px;
+  background: #333;
+}
+.header .navBar ul li a{
+  transition: 0.3s ease all;
+  font-size: 17px;
+  color: #000;
+  display: block;
+  padding: 5px 0px;
+}
+.header .navBar ul li.active a,
+.header .navBar ul li a:hover{
+  color: #114791;
+}
+.header .navBar ul li:last-of-type{
+  padding-right: 0px;
+}
+.header .navBar ul li:last-of-type:before{
+  display: none;
+}
+.header.sType .header-logo-nextbank img{
+  height: 24px;
+}
+.header.sType .header-logo-dividingLine{
+  height: 24px;
+}
+@media screen and (max-width: 1199px){.header .navBar ul li{
+    padding: 0px 9px;
+  }}
+@media screen and (max-width: 991px){.header{
+    padding: 25px;
+  }
+.header .navBar{
+    float: none;
+    position: fixed;
+    right: -100%;
+    top: 60px;
+    transition: 0.6s ease all;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    padding: 11px 0px;
+  }
+.header .navBar.show{
+    right: 15px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.4);
+  }
+.header .navBar.show ul li{
+    animation: mobileNav 0.4s ease-out alternate backwards;
+  }
+.header .navBar.show ul li:nth-of-type(1){
+    animation-delay: 0.08s;
+  }
+.header .navBar.show ul li:nth-of-type(2){
+    animation-delay: 0.16s;
+  }
+.header .navBar.show ul li:nth-of-type(3){
+    animation-delay: 0.24s;
+  }
+.header .navBar.show ul li:nth-of-type(4){
+    animation-delay: 0.32s;
+  }
+.header .navBar ul{
+    text-align: center;
+  }
+.header .navBar ul li{
+    padding: 0px 10px;
+    display: block;
+  }
+.header .navBar ul li:before{
+    display: none;
+  }
+.header .navBar ul li:last-of-type{
+    padding: 0px 10px;
+  }
+.header .navBar ul li a{
+    border-bottom: none;
+    border-radius: 40px;
+    padding: 10px 15px;
+  }
+.header .navBar ul li.active a,
+  .header .navBar ul li a:hover{
+    color: #fff;
+    background: #0d4588;
+  }
+.header .navBar ul li.active a{
+    background: #0d4588;
+    color: #fff;
+  }}
+@media screen and (max-width: 767px){.header{
+    padding: 15px 10px;
+  }
+.header-logo{
+    width: auto;
+    gap: 10px;
+  }
+.header-logo-kgi img{
+    width: 110px;
+  }
+.header-logo-nextbank img{
+    height: 22px;
+  }
+.header-logo-dividingLine{
+    height: 22px;
+  }
+.header .navBar.show{
+    right: 10px;
+  }
+.header .navBar ul li a{
+    font-size: 16px;
+  }}
+@media screen and (max-width: 359px){.header .navBar.show{
+    right: 5px;
+  }}
+.footer{
+  background: #00367c;
+  color: #fff;
+  padding: 19px 0;
+}
+.footer .container{
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.footer-content{
+  float: left;
+}
+.footer-content a{
+  color: #fff;
+}
+.footer-content-block{
+  display: inline-block;
+  vertical-align: middle;
+}
+.footer-content .linkText{
+  color: #ffde45;
+}
+.footer-share{
+  float: right;
+  display: flex;
+  font-size: 36px;
+  line-height: 1;
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+  display: none;
+}
+.footer-share li{
+  padding: 0 5px;
+}
+.footer-share li a{
+  color: #fff;
+  transition: 0.3s ease all;
+}
+.footer-share li a svg{
+  width: 25px;
+  fill: #fff;
+}
+.footer-share li a svg.fbIconSvg, .footer-share li a svg.igIconSvg{
+  transform: translateY(2px);
+}
+.footer-share li a:hover{
+  opacity: 0.7;
+}
+@media screen and (max-width: 1199px){.footer-content{
+    float: none;
+    text-align: center;
+  }
+.footer-share{
+    float: none;
+    justify-content: center;
+    margin-top: 20px;
+  }}
+@media screen and (max-width: 991px){.footer-content{
+    font-size: 15px;
+  }
+.footer-share{
+    padding-bottom: 40px;
+  }}
+.fixedBtn{
+    background: #fff;
+    border-radius: 12px 0 0 12px;
+    padding: 6px 12px;
+    position: fixed;
+    top: 50%;
+    right: 0;
+    z-index: 3;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    -webkit-box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.15)
+}
+.fixedBtn ul{
+    padding: 0;
+    margin: 0;
+    list-style: none
+}
+.fixedBtn ul li{
+    padding: 0;
+    border-bottom: 1px solid #b7b7b7
+}
+.fixedBtn ul li:last-of-type{
+    border-bottom-width: 0
+}
+.fixedBtn ul li a{
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    color: #000;
+    padding: 12px 0
+}
+.fixedBtn ul li a img{
+    width: 60px;
+    display: block;
+    margin: 0 auto 5px;
+    -webkit-transition: 0.3s ease all;
+    transition: 0.3s ease all;
+
+}
+.fixedBtn ul li a:hover img{
+    scale: 1.05;
+}
+@media screen and (max-width:991px){.fixedBtn{
+        top: auto;
+        bottom: 0;
+        left: 0;
+        -webkit-transform: translateY(0);
+        transform: translateY(0);
+        border-radius: 0;
+        padding: 0
+    }
+.fixedBtn ul{
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex
+    }
+.fixedBtn ul li{
+        width: 50%;
+        border-bottom-width: 0;
+        border-right: solid 1px #b7b7b7
+    }
+.fixedBtn ul li:last-of-type{
+        border-right-width: 0
+    }
+.fixedBtn ul li a{
+        font-size: 14px;
+        padding: 5px 0
+    }
+.fixedBtn ul li a img{
+        width: 50px;
+        margin: 2px auto 0
+    }}
+.fixedBtn-btn{
+    padding: 6px 12px;
+    position: fixed;
+    top: 68%;
+    right: 0;
+    z-index: 3;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    -webkit-transition: 0.3s ease;
+    transition: 0.3s ease
+}
+.fixedBtn-btn a :hover{
+    scale: 1.1;
+    -webkit-transition: 0.5s;
+    transition: 0.5s
+}
+@media screen and (max-width:460px){.fixedBtn-btn{
+        top: 78%;
+        right: -13%;
+    }
+.fixedBtn-btn img{
+        width: 60%;
+    }}
+@media screen and (max-width:375px){.fixedBtn-btn{
+        top: 70%;
+        right: -15%;
+    }}
+.topBtn{
+  position: fixed;
+  z-index: 3;
+  bottom: 35px;
+  right: 15px;
+  transition: 0.5s ease transform, 0.3s ease opacity;
+  opacity: 0;
+}
+.topBtn a{
+  display: flex;
+  border-radius: 100%;
+  width: 45px;
+  height: 45px;
+  background: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  color: #fff;
+  font-size: 12px;
+  box-sizing: border-box;
+  transition: 0.3s ease all;
+  position: relative;
+  top: 0px;
+  overflow: hidden;
+  box-shadow: 0px 0px 0px 2px #fff;
+  justify-content: center;
+  align-items: center;
+}
+.topBtn a:hover{
+  opacity: 0.7;
+}
+.topBtn a .material-symbols-outlined{
+  transform: translateY(0);
+}
+@media screen and (max-width: 1199px){.topBtn{
+    right: 10px;
+  }}
+@media screen and (max-width: 767px){.topBtn{
+    bottom: 70px;
+  }
+.topBtn a{
+    width: 40px;
+    height: 40px;
+    font-size: 0px;
+  }}
+.footer{font-size:16px}.footer .container{width:1170px;max-width:100%;margin:auto;padding:0 15px}.clearfix:after{content:"";display:table;clear:both}
+
+/* Restore link reset used by the original common stylesheet. */
+.topBtn a{text-decoration:none}
+.topBtn .material-symbols-outlined{font-family:'Material Symbols Outlined';font-weight:normal;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;word-wrap:normal;direction:ltr;-webkit-font-feature-settings:'liga';-webkit-font-smoothing:antialiased}
+
