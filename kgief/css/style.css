@@ -3239,3 +3239,20 @@ a[data-it-link="trading-fees"]:not(.detail-link) {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* 沿用 ipmcampaign 公版懸浮按鈕；只有一顆時填滿底列。 */
+
+@media (max-width: 991px) {
+
+  body {
+    padding-bottom: 76px;
+  }
+
+  .fixedBtn ul li:only-child {
+    width: 100%;
+  }
+
+  .topBtn {
+    bottom: 84px;
+  }
+}
